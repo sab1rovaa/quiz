@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  /* Juda zamonaviy quyuq gradient */
+  background: radial-gradient(circle at top right, #1e293b, #0f172a);
+  color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.App {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* Konteyner - Shaffof va Neon effektli */
+.quiz-container {
+  background: rgba(30, 41, 59, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  width: 100%;
+  max-width: 550px;
+  border-radius: 24px;
+  padding: 40px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+  font-weight: 800;
+  font-size: 2.2rem;
+  background: linear-gradient(to right, #38bdf8, #818cf8);
+background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+-webkit-background-clip: text;
+background-clip: text; /* Standart variant */
+-webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.question-text {
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 30px 0;
+  text-align: center;
+  color: #e2e8f0;
+}
+
+/* Tugmalar - Neon va Silliq */
+button {
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-family: 'Poppins', sans-serif;
+}
+
+.answer-btn {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.03);
+  color: #cbd5e1;
+  padding: 16px 24px;
+  border-radius: 16px;
+  margin-bottom: 12px;
+  font-size: 1rem;
+  text-align: left;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.answer-btn:hover {
+  background: rgba(56, 189, 248, 0.1);
+  border-color: #38bdf8;
+  color: #38bdf8;
+  transform: translateX(10px);
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+}
+
+/* Asosiy harakat tugmalari */
+.start-btn, .save-btn, .restart-btn {
+  background: #38bdf8;
+  color: #0f172a;
+  padding: 14px 32px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  box-shadow: 0 10px 15px -3px rgba(56, 189, 248, 0.4);
+  margin: 20px auto;
+  display: block;
+}
+
+.start-btn:hover {
+  background: #7dd3fc;
+  box-shadow: 0 0 30px rgba(56, 189, 248, 0.6);
+}
+
+.add-mode-btn {
+  background: transparent;
+  color: #94a3b8;
+  border: 1px solid #475569;
+  padding: 10px 20px;
+  border-radius: 12px;
+  margin: 0 auto;
+  display: block;
+}
+
+.add-mode-btn:hover {
+  color: white;
+  border-color: #94a3b8;
+}
+
+/* Inputlar */
+.input-field, .answer-input-group {
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid #334155;
+  color: white;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+/* Natija qismi */
+.final-score {
+  font-size: 6rem;
+  font-weight: 800;
+  text-align: center;
+  color: #38bdf8;
+  text-shadow: 0 0 40px rgba(56, 189, 248, 0.5);
+  margin: 10px 0;
+}
+
+.quiz-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #64748b;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Animatsiya */
+.fade-in {
+  animation: fadeIn 0.6s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
